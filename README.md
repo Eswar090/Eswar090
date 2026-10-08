@@ -9,7 +9,7 @@
 
 <!-- Social Links with Glowing Effect -->
 <p align="center">
-  <a href="www.linkedin.com/in/eswar-maddoju-784863356">
+  <a href="https://www.linkedin.com/in/eswar-maddoju-784863356">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5"/>
   </a>
   <a href="">
